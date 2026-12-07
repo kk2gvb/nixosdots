@@ -1,7 +1,7 @@
 { pkgs, inputs, ... }:
 
 {
-  imports = [ inputs.stylix.homeModules.stylix ];
+  imports = [ inputs.stylix.homeManagerModules.stylix ];
   stylix = {
     enable = true;
 
@@ -41,8 +41,8 @@
     };
 
     cursor = {
-      package = pkgs.bibata-cursors;
-      name = "Bibata-Modern-Ice";
+      package = pkgs.phinger-cursors;
+      name = "phinger-cursor-dark";
       size = 24;
     };
 

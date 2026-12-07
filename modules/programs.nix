@@ -2,7 +2,7 @@
 
 {
   # PROGRAMS
-  programs.firefox.enable = true;
+  # programs.firefox.enable = true;
 
   programs.steam = {
     enable = true;

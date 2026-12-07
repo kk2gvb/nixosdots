@@ -7,7 +7,7 @@
   imports =
     [
       ./hardware-configuration.nix
-
+      ./tlauncher.nix
       # ./disko.nix
 
       ./modules/boot.nix
@@ -25,17 +25,23 @@
       ./modules/user-configuration.nix
       ./modules/programs.nix
       ./modules/fonts.nix
+      ./modules/silent-sddm.nix
+      
+      
+      # ./happ-nixos/happ-module.nix
     ];
-
     
   # ADDING FLAKES SUPPORT
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
+  # # Use latest kernel
+  # boot.kernelPackages = pkgs.linuxPackages_7_1;
   # Use latest kernel
-  boot.kernelPackages = pkgs.linuxPackages_7_1;
-
+  boot.kernelPackages = pkgs.linuxPackages_latest;
   # HOSTNAME
   networking.hostName = "nixos";
+
+  # services.happ.enable = true;
 
   # Select internationalisation properties.
   # i18n.defaultLocale = "en_US.UTF-8";
@@ -51,6 +57,7 @@
     wget
     curl
     git
+    gh
     ntfs3g
     xwayland-satellite
 
@@ -60,10 +67,31 @@
     qt5.qtbase
     qt6.qtbase
     qt6.qtwayland
-    amnezia-vpn
-    zapret
+    jdk25
+    whatsapp-electron
+    # amnezia-vpn-bin
+    fastfetch
+    macchina
+    
+    adwaita-icon-theme
   ];
 
-  system.stateVersion = "26.05";
+  # Docker
+  virtualisation.docker.enable = true;
+
+#   systemd.services.amnezia-vpn = {
+#     description = "AmneziaVPN Service";
+#
+#     after = [ "network.target" ];
+#     wantedBy = [ "multi-user.target" ];
+#
+#     serviceConfig = {
+#       Type = "simple";
+#       Restart = "always";
+#       RestartSec = 1;
+#
+#       ExecStart = "${pkgs.amnezia-vpn-bin}/bin/AmneziaVPN-service";
+#     };
+#   };
 }
 

@@ -10,7 +10,7 @@
 
     # BROWSERS
     pkgs.chromium
-    pkgs-unstable.librewolf
+    # pkgs-unstable.librewolf
     pkgs-unstable.tor-browser
 
     # CHATTING
@@ -86,9 +86,9 @@
     pkgs.zathura
     # pkgs.fzf
 
-    pkgs.qt6.qtbase
-    pkgs.qt5.qtbase
-    pkgs.qt6.qtwayland
+    # pkgs.qt6.qtbase
+    # pkgs.qt5.qtbase
+    # pkgs.qt6.qtwayland
 
     # LaTeX
     pkgs.texmaker
@@ -103,5 +103,9 @@
 
     # codex
     pkgs.codex
+
+    # Amnezia
+    pkgs.amnezia-vpn-bin
+
   ];
 }

@@ -12,7 +12,7 @@
     };
 
     stylix = {
-      url = "github:nix-community/stylix/release-26.05";
+      url = "github:nix-community/stylix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -30,14 +30,25 @@
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    
+    silentSDDM = {
+      url = "github:uiriansan/SilentSDDM";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
+    nvim-cfg = {
+      url = "github:kk2gvb/nvim-cfg/master";
+      flake = false;
+    }; 
     # hydenix = {
     #   url = "github:richen604/hydenix";
     #   inputs.nixpkgs.follows = "nixpkgs-unstable";
     # };
+    happ-nix.url = "github:d4hl/happ-nix";
+
   };
 
-  outputs = { self, nixpkgs, nixpkgs-unstable, disko, home-manager, stylix, niri, noctalia, ... }@inputs:
+  outputs = { self, nixpkgs, nixpkgs-unstable, disko, home-manager, stylix, niri, noctalia, happ-nix, ... }@inputs:
   let
     system = "x86_64-linux";
     hostname = "nixos";
@@ -57,9 +68,25 @@
       };
 
       modules = [
-        disko.nixosModules.disko
-
+        # disko.nixosModules.disko
+        {
+            nixpkgs.overlays = [
+            (final: prev: {
+                amnezia-vpn-bin = final.callPackage ./packages/amnezia-vpn-bin.nix {};
+            })
+            ];
+        }
         ./configuration.nix
+        
+        inputs.silentSDDM.nixosModules.default
+
+        happ-nix.nixosModules.default
+        {
+            programs.happ.enable = true;
+            programs.happ.tunMode.enable = true;
+        }
+
+	# stylix.homeModules.stylix
 
         home-manager.nixosModules.home-manager
         # niri.nixosModules.niri
@@ -71,7 +98,6 @@
             extraSpecialArgs = { inherit pkgs-unstable inputs user; };
             users.${user.username} = {
               imports = [
-                # inputs.stylix.homeModules.stylix
                 ./home/default.nix
               ];
             };

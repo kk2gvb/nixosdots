@@ -3,7 +3,7 @@
 {
   home.username = user.username;
   home.homeDirectory = user.homeDir;
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 
   imports = [
     ./packages.nix
@@ -15,7 +15,7 @@
     ./programs/zsh.nix
     ./programs/neovim.nix
     ./programs/fastfetch.nix
-    ./programs/stylix.nix
+    # ./programs/stylix.nix
     ./programs/dunst.nix
     ./programs/rofi.nix
     ./programs/vscodium.nix
