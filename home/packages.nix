@@ -10,7 +10,7 @@
 
     # BROWSERS
     pkgs.chromium
-    # pkgs-unstable.librewolf
+    # pkgs.firefox
     pkgs-unstable.tor-browser
 
     # CHATTING
@@ -107,5 +107,7 @@
     # Amnezia
     pkgs.amnezia-vpn-bin
 
+    # Spotify
+    pkgs.spotify
   ];
 }

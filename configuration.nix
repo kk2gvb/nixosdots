@@ -69,7 +69,7 @@
     qt6.qtwayland
     jdk25
     whatsapp-electron
-    # amnezia-vpn-bin
+    amnezia-vpn-bin
     fastfetch
     macchina
     
@@ -79,19 +79,19 @@
   # Docker
   virtualisation.docker.enable = true;
 
-#   systemd.services.amnezia-vpn = {
-#     description = "AmneziaVPN Service";
-#
-#     after = [ "network.target" ];
-#     wantedBy = [ "multi-user.target" ];
-#
-#     serviceConfig = {
-#       Type = "simple";
-#       Restart = "always";
-#       RestartSec = 1;
-#
-#       ExecStart = "${pkgs.amnezia-vpn-bin}/bin/AmneziaVPN-service";
-#     };
-#   };
+  systemd.services.amnezia-vpn = {
+    description = "AmneziaVPN Service";
+
+    after = [ "network.target" ];
+    wantedBy = [ "multi-user.target" ];
+
+    serviceConfig = {
+      Type = "simple";
+      Restart = "always";
+      RestartSec = 1;
+
+      ExecStart = "${pkgs.amnezia-vpn-bin}/bin/AmneziaVPN-service";
+    };
+  };
 }
 
