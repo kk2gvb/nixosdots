@@ -1,5 +1,0 @@
-/* THEME */
-@theme "theme.rasi"
-
-/* TEMPLATE */
-@import "templates/wall-selector.rasi"

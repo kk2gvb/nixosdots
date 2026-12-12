@@ -40,6 +40,11 @@
       url = "github:kk2gvb/nvim-cfg/master";
       flake = false;
     }; 
+    
+    hypr-dotfiles = {
+      url = "github:kk2gvb/hypr-dotfiles/main";
+      flake = false;
+    };
     # hydenix = {
     #   url = "github:richen604/hydenix";
     #   inputs.nixpkgs.follows = "nixpkgs-unstable";

@@ -198,6 +198,23 @@
         "type": "github"
       }
     },
+    "hypr-dotfiles": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796921687,
+        "narHash": "sha256-aSR8ivtBnWcbmVQGWkXbepc3kYjcJ6G3fZpo7LTMtM4=",
+        "owner": "kk2gvb",
+        "repo": "hypr-dotfiles",
+        "rev": "68482d302b3a5743bf95de151ddf6ac6b1ed5c4c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kk2gvb",
+        "ref": "main",
+        "repo": "hypr-dotfiles",
+        "type": "github"
+      }
+    },
     "niri": {
       "inputs": {
         "niri-stable": "niri-stable",
@@ -387,6 +404,7 @@
         "disko": "disko",
         "happ-nix": "happ-nix",
         "home-manager": "home-manager",
+        "hypr-dotfiles": "hypr-dotfiles",
         "niri": "niri",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-unstable": "nixpkgs-unstable",
