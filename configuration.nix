@@ -74,6 +74,7 @@
     macchina
     
     adwaita-icon-theme
+    gnome-disk-utility
   ];
 
   # Docker

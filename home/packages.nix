@@ -99,7 +99,8 @@
     pkgs-unstable.protonup-qt
     
     # music
-    pkgs.yandex-music
+    pkgs.spotify
+    pkgs.easyeffects
 
     # codex
     pkgs.codex
@@ -107,7 +108,5 @@
     # Amnezia
     pkgs.amnezia-vpn-bin
 
-    # Spotify
-    pkgs.spotify
   ];
 }
