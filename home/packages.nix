@@ -101,6 +101,7 @@
     # music
     pkgs.spotify
     pkgs.easyeffects
+    pkgs.strawberry
 
     # codex
     pkgs.codex
