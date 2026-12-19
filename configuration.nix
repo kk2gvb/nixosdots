@@ -57,6 +57,7 @@
     wget
     curl
     git
+    lazygit
     gh
     ntfs3g
     xwayland-satellite
@@ -68,7 +69,6 @@
     qt6.qtbase
     qt6.qtwayland
     jdk25
-    whatsapp-electron
     amnezia-vpn-bin
     fastfetch
     macchina

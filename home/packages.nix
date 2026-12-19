@@ -17,6 +17,7 @@
     pkgs-unstable.telegram-desktop
     pkgs-unstable.element-desktop
     pkgs.discord-ptb
+    pkgs.whatsapp-electron
 
     # TORRENT
     pkgs-unstable.qbittorrent
