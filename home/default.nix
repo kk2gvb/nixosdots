@@ -8,14 +8,12 @@
   imports = [
     ./packages.nix
 
-    ./scripts/scripts.nix
 
     ./programs/git.nix
     ./programs/alacritty.nix
     ./programs/zsh.nix
     ./programs/neovim.nix
     ./programs/fastfetch.nix
-    ./programs/dunst.nix
     ./programs/vscodium.nix
 
     ./desktop/hyprland.nix

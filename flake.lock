@@ -201,11 +201,11 @@
     "hypr-dotfiles": {
       "flake": false,
       "locked": {
-        "lastModified": 1797677927,
-        "narHash": "sha256-JuoXODKuL78/sBSTgB51tNKuRh+0I6O+p6EzxyVuLBs=",
+        "lastModified": 1797707653,
+        "narHash": "sha256-ksnweBQDoSvY74E8AnfLKrx5TsEud2bs1dmAbBpN2ag=",
         "owner": "kk2gvb",
         "repo": "hypr-dotfiles",
-        "rev": "1c94ec0d14d38fecbef79046bfa0340c9d18a542",
+        "rev": "3678a421c82b8ff46f0445be66a58abc391681b6",
         "type": "github"
       },
       "original": {

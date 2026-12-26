@@ -19,6 +19,9 @@
     pkgs.discord-ptb
     pkgs.whatsapp-electron
 
+    #RustDesk
+    pkgs.rustdesk
+
     # TORRENT
     pkgs-unstable.qbittorrent
     
